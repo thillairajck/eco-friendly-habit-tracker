@@ -1,0 +1,104 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#E8F5E9,#C8E6C9);
+}
+
+.container{
+    padding:30px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#1B5E20;
+}
+
+.header p{
+    color:#555;
+}
+
+.add-habit{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.add-habit input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+}
+
+.add-habit button{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.habit-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.habit-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.habit-card:hover{
+    transform:translateY(-5px);
+}
+
+.icon{
+    font-size:40px;
+}
+
+.habit-card h3{
+    color:#2E7D32;
+}
+
+.habit-card button{
+    background:#2E7D32;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+.nav{
+    text-align:center;
+    padding:15px;
+}
+
+.nav a{
+    text-decoration:none;
+    margin:0 15px;
+    color:#1B5E20;
+    font-weight:bold;
+}
+.edit-btn{
+    color:blue;
+    text-decoration:none;
+    margin-right:15px;
+    font-weight:bold;
+}
+
+.delete-btn{
+    color:red;
+    text-decoration:none;
+    font-weight:bold;
+}

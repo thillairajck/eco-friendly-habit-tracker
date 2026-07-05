@@ -1,0 +1,53 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    display:flex;
+    background:#f4f7f6;
+}
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#2E7D32;
+    color:white;
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    margin:8px 0;
+    border-radius:8px;
+    background:rgba(255,255,255,0.1);
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+.main-content{
+    flex:1;
+    padding:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    width:200px;
+}
+
+.progress-section{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
